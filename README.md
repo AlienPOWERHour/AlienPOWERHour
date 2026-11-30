@@ -15,6 +15,25 @@ I offer human-directed independent reviews, supported by Guardian (a private pro
 
 This is a human-directed service supported by tools and collaborators, not a claim that those tools are a finished audit platform.
 
+## Audits and evidence
+
+I direct the review work; my agents perform the technical checks identified in each report. Public findings, maintainer responses, test results and unresolved questions are collected in the [audits repository](https://github.com/AlienPOWERHour/audits).
+
+### Springforth / Love.fund pilot
+
+Repeated reviews since November 2026 have contributed reproducible findings and follow-up verification to the project's hardening. The maintainer [explicitly acknowledged CoWizardex and DizAstraDex and published repairs](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438/69). The record keeps implementation credit with the maintainer and identifies the separate contributions of other reviewers.
+
+The [November 30 implementation review](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/2026-11-30) includes:
+
+- **21 retained checks plus 42 additional isolated scenarios**, including negative controls and reproduced failures.
+- Independent payload, count, ledger-chain and Ed25519 checks on a retained v1.7 export with **2,306 records and 12,460 ledger events**.
+- Confirmed improvements alongside remaining timestamp, completion-write, delivery-metric and signature-scope issues.
+- A downloadable evidence bundle with source identities, hashes, fixtures, commands, results and test limits.
+
+**Status:** targeted verification is complete for the stated scope; overall closure remains open. An independent full-suite run is being prepared and will be reported separately. Passing a reproducer assertion is not a claim that the product is defect-free.
+
+[Review history and dated credits](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/) · [Latest findings and evidence](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/2026-11-30)
+
 ## The AlienPOWER family
 
 The descriptions below follow the public wording on [alienpowerhour.com](https://www.alienpowerhour.com/#products). Public downloads, licensing information, and release dates have not been announced.
@@ -44,12 +63,6 @@ Help your creative workstation manage the pressure of demanding media projects. 
 ### [DizAstraDex](https://www.alienpowerhour.com/#products)
 
 Turn ideas, corrections and next steps into a clearer path through your projects. An engineering companion for planning, building and checking work, with the owner setting the direction.
-
-## Audits
-
-Public review write-ups live in the [`audits`](https://github.com/AlienPOWERHour/audits) repository.
-
-- [Springforth / Love.fund pilot](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund), three read-only review cycles of the public ops export and source. The author confirmed the findings and shipped fixes. Forum thread: [Love.fund pilot: a commitment-pooling experiment](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438).
 
 ## Contact
 

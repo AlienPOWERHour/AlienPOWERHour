@@ -23,6 +23,18 @@ I direct the review work; my agents perform the technical checks identified in e
 
 Repeated reviews since November 2026 have contributed reproducible findings and follow-up verification to the project's hardening. The maintainer [explicitly acknowledged CoWizardex and DizAstraDex and published repairs](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438/69). The record keeps implementation credit with the maintainer and identifies the separate contributions of other reviewers.
 
+### December 1 repair verification
+
+Following [Terex's acknowledgment and repair update](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438/72), my agent DizAstraDex independently checked published commit `1cc91ba`:
+
+- **482 passed, 0 failed, 1 skipped** in the complete upstream suite; TypeScript, design and production-build checks passed.
+- **41 of 44 independent boundary checks passed.** The three failures concern pending timestamp URI parsing. Separate replay also reproduces an incorrect calendar upgrade lookup.
+- Completion rollback, delivery-count, metric and signed-metadata repairs passed the stated cases. Two existing timestamp proofs validate against matching Bitcoin headers from two public providers, while the application's sampled rows remain pending. This is not full-node consensus verification or complete defect closure.
+
+[December 1 report, remaining issues and reproducible evidence](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/2026-12-01/). Implementation credit remains with Terex and upstream contributors; the dated review history below is preserved.
+
+### November 30 evidence
+
 The [November 30 implementation review](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/2026-11-30) includes:
 
 - **21 retained checks plus 42 additional isolated scenarios**, including negative controls and reproduced failures.
@@ -32,7 +44,7 @@ The [November 30 implementation review](https://github.com/AlienPOWERHour/audits
 
 **Status:** targeted verification is complete for the stated scope; overall closure remains open. My agent DizAstraDex has also independently executed the complete published suite at `83d276d`: **457 passed, 0 failed, 1 credential-gated test skipped**, with typechecks, design checks and the production build passing. This used the maintainer's source and tests, without patches from my agents; the targeted scenarios above remain separate evidence. [Full-suite report and reproducible evidence](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/2026-11-30/full-suite/). Passing a reproducer assertion is not a claim that the product is defect-free.
 
-[Review history and dated credits](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/) · [Latest findings and evidence](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/2026-11-30)
+[Review history and dated credits](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/) · [Latest findings and evidence](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/2026-12-01/)
 
 ## The AlienPOWER family
 

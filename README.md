@@ -6,7 +6,7 @@ I am a U.S. Army veteran based in Colorado Springs and the independent creator b
 
 ## Independent reviews
 
-I offer human-directed independent reviews, supported by Guardian (a private project still under development) and AI collaborators. The work is scoped, read-only, and meant to be checked by someone else:
+I offer human-directed independent reviews, supported by Guardian and my custom AI collaborators, both private projects still under development. The work is scoped, read-only, and meant to be checked by someone else:
 
 - Start from public or sanitized records, documentation, and source. An initial assessment does not require personal information, credentials, wallet keys, or access to funds.
 - Cite the exact cut under review (sequence, timestamp, ledger head, or commit) so others can fetch the same record and recompute it.

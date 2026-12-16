@@ -64,9 +64,9 @@ Guardian is still a private project under development. I use it to help coordina
 
 Reach your AI workspace from your browser and keep your conversations close at hand. A home for your projects and saved sessions, built around continuing the work you already started.
 
-### [ACM](https://www.alienpowerhour.com/#products) (Alien Computer Manager)
+### [ACM](https://www.alienpowerhour.com/#products) (Alien Command Manager)
 
-Bring supported AI assistants closer to the files and tools you work with. Alien Computer Manager connects authorized assistants with your computer for the tasks you choose.
+Bring supported AI assistants closer to the files and tools you work with. Alien Command Manager connects authorized assistants with your computer for the tasks you choose.
 
 ### [RAM Guard](https://www.alienpowerhour.com/#products)
 

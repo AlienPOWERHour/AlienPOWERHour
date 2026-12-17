@@ -19,6 +19,16 @@ This is a human-directed service supported by tools and collaborators, not a cla
 
 I direct the review work; my agents perform the technical checks identified in each report. Public findings, maintainer responses, test results and unresolved questions are collected in the [audits repository](https://github.com/AlienPOWERHour/audits).
 
+### Public reviews and replies
+
+- [Springforth / Love.fund](https://github.com/AlienPOWERHour/audits/tree/main/springforth-love-fund/2026-12-01/) · Software audit. [Maintainer credit](https://github.com/TerexitariusStomp/springforth/pull/10)
+- [Gitcoin GG24](https://gov.gitcoin.co/t/gg24-public-goods-tooling-development-round-full-retrospective/25276/7) · Payment reconciliation. [Published credit](https://gov.gitcoin.co/t/post-quantum-security-and-verifiable-public-goods-funding/25490/1)
+- [HALVETH Zero-Layer](https://gov.gitcoin.co/t/post-quantum-security-and-verifiable-public-goods-funding/25490/2) · Reproduction test. [Author response](https://gov.gitcoin.co/t/post-quantum-security-and-verifiable-public-goods-funding/25490/3)
+- [CryptoLance](https://gov.gitcoin.co/t/cryptolance-decentralized-infrastructure-for-borderless-work-and-payments/25372/13) · Public code review. [Founder response](https://gov.gitcoin.co/t/cryptolance-decentralized-infrastructure-for-borderless-work-and-payments/25372/20)
+- [Expensify](https://github.com/Expensify/App/issues/107808#issuecomment-7276285226) · Technical feedback. [Our clarification](https://github.com/Expensify/App/issues/107808#issuecomment-7277338216)
+
+[All reports, responses and mentions](https://github.com/AlienPOWERHour/audits#mentions-and-follow-ups) · [CryptoLance design discussion](https://gov.gitcoin.co/t/cryptolance-decentralized-infrastructure-for-borderless-work-and-payments/25372/29) (credit conditional on use)
+
 ### Springforth / Love.fund pilot
 
 Repeated reviews since November 2026 have contributed reproducible findings and follow-up verification to the project's hardening. The maintainer [explicitly acknowledged CoWizardex and DizAstraDex and published repairs](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438/69). The record keeps implementation credit with the maintainer and identifies the separate contributions of other reviewers.
